@@ -1,1 +1,3 @@
 **F (Ali):** Gibt es eine Empfehlung für ein Scrum Tool, um ein Epic zu visualisieren?
+
+**A (Mark):** Online: [Jira](https://www.atlassian.com/software/jira), [Trello](http://trello.com), Offline: [Post-It Notes](http://www.3m-buerosortiment.de/produkte/post-it-bueroprodukte/post-it-notes-und-spender/post-it-super-sticky-meeting-notes?d=Post-it®+Super+Sticky+Meeting+Notes+6445-4SS). Und übergeordnet: Be pragmatic.
