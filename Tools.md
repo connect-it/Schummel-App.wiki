@@ -1,1 +1,1 @@
-**F (Ali):** Gibt es eine Empfehlung für ein Scrum Tool, um die Epics zu visualisieren?
+**F (Ali):** Gibt es eine Empfehlung für ein Scrum Tool, um ein Epic zu visualisieren?
