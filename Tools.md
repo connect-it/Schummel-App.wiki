@@ -1,0 +1,1 @@
+**F (Ali):** Gibt es eine Empfehlung für ein Scrum Tool, um die Epics zu visualisieren?
